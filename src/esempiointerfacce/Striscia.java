@@ -1,5 +1,5 @@
 package esempiointerfacce;
-
+//Modifica per GIT
 public interface Striscia {
 	
 	public void striscia();

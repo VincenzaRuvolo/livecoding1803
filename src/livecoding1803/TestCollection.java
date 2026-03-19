@@ -9,6 +9,7 @@ import java.util.Collection;
 
 public class TestCollection {
 
+	//Modifica per GIT
 	public static void main(String[] args) {
 
 		/*
